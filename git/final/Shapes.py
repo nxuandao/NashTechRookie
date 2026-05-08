@@ -41,7 +41,9 @@ class Shapes(object):
 
 
     #   calculate the perimeter of a square
-    def perimeterOfSquare(self, side):
+    def calculate_square_perimeter(self, side):
+        if side <= 0:
+            raise ValueError("Side length must be greater than zero")
         return side * 4
 
     # calculate the perimeter of a square

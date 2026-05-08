@@ -28,7 +28,8 @@ def main():
     
     #6. Perimeter of The Square 
     shapes = Shapes()
-    print("The perimeter of the square is:", shapes.perimeterOfSquare(8))
+    side = float(input("Enter the side length of the square: "))
+    print("The perimeter of the square is:", shapes.calculate_square_perimeter(side))
 
 
     #3. Rectangle
