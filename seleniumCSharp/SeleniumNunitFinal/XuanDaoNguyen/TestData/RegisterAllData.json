@@ -1,0 +1,31 @@
+[
+  {
+    "FirstName": "Nguyen",
+    "LastName": "Dao",
+    "Email": "nguyendao@gmail.com",
+    "Gender": "Male",
+    "Phone": "0987654321",
+    "DateOfBirth": "20-May-26",
+    "Subject": "Maths",
+    "Hobbies": "Sports",
+    "UploadFile": "C:\\Users\\Admin\\Downloads\\testPicture\\picture1.jpg",
+    "CurrentAddress": "Ho Chi Minh City",
+    "State": "NCR",
+    "City": "Noida"
+  },
+  {
+    "FirstName": "Le",
+    "LastName": "Van",
+    "Email": "levan@gmail.com",
+    "Gender": "Male",
+    "Phone": "0912345678",
+    "DateOfBirth": "23-May-26",
+    "Subject": "English",
+    "Hobbies": "Reading",
+    "UploadFile": "C:\\Users\\Admin\\Downloads\\testPicture\\picture2.jpg",
+    "CurrentAddress": "Ha Noi",
+    "State": "Haryana",
+    "City": "Karnal"
+  }
+  
+]
