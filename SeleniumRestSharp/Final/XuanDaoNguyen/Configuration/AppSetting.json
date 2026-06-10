@@ -1,0 +1,9 @@
+{
+    "BaseUrl": "https://demoqa.com",
+    "AccessToken": "",
+    "UserEndpoint": "/Account/v1/User",
+    "BooksEndpoint": "/BookStore/v1/Books",
+    "DeleteBookEndpoint": "/BookStore/v1/Book",
+    "GenerateTokenEndpoint": "/Account/v1/GenerateToken",
+    "ReplaceBookEndpoint": "/BookStore/v1/Books"
+}

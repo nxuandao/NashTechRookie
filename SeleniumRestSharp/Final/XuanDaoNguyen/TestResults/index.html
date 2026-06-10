@@ -1,0 +1,1519 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+ <title></title>
+ <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/css/spark-style.css" rel="stylesheet" />
+ <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/js/jsontree.js"></script>
+ <style></style>
+</head>
+<body class="spa  standard">
+ <div class="app">
+  <div class="layout">
+   <div class="header navbar">
+ <div class="vheader">
+  <div class="nav-logo">
+   <a href="#">
+	 <div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/commons/img/logo.png')"></div>
+   </a>
+  </div>
+  <ul class="nav-left">
+   <li class="search-box">
+	<a class="search-toggle" href="#"><i class="search-icon fa fa-search"></i><i class="search-icon-close fa fa-close"></i></a>
+   </li>
+   <li class="search-input">
+    <input id="search-tests" class="form-control" type="text" placeholder="Search...">
+   </li>
+  </ul>
+  <ul class="nav-right">
+   <li class="m-r-10"><a href="#"><span class="badge badge-primary"></span></a></li>
+   <li class="m-r-10">
+    <a href="#"><span class="badge badge-primary">7/6/2026 5:05:18 PM</span></a>
+   </li>
+  </ul>
+ </div>
+</div>
+   <div class="side-nav">
+ <div class="side-nav-inner">
+  <ul class="side-nav-menu">
+   <li class="nav-item dropdown" onclick="toggleView('test-view')">
+    <a id="nav-test" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-list"></i></span>
+    </a>
+   </li>
+   <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+    <a id="nav-dashboard" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-bar-chart"></i></span>
+    </a>
+   </li>
+  </ul>
+ </div>
+</div>
+
+   <div class="vcontainer">
+    <div class="main-content">
+     
+
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left">
+        <li><a href="#"><span class="font-size-14">Tests</span></a></li>
+      </ul>
+      <ul class="tools text-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+          <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>             <div class="dropdown-divider"></div>
+            <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item" status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">BookStoreTests</p>
+            <p class="text-sm">
+              <span>5:05:18 PM</span> / <span>18629.64 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">BookStoreTests</h5>
+                  <span class='badge badge-success'>7/6/2026 5:05:18 PM</span>
+                  <span class='badge badge-danger'>7/6/2026 5:05:36 PM</span>
+                  <span class='badge badge-default'>18629.64 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>7106.48</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="2">AddBookToCollectionSuccessfully</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3MjN9.8FnSU3O-aygA9zpzRYoNqnQTv-Dqa4c0tiSP2jCieII",
+  "expires": "2026-06-14T10:05:23.348Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Endpoint: /BookStore/v1/Books        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+Status Code: 201 - Created        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:24</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "books": [
+    {
+      "isbn": "9781491950296"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:25</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:25</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:25</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:25</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    },
+    {
+      "isbn": "9781491950296",
+      "title": "Programming JavaScript Applications",
+      "subTitle": "Robust Web Architecture with Node, HTML5, and Modern JS Libraries",
+      "author": "Eric Elliott",
+      "publish_date": "2014-07-01T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 254,
+      "description": "Take advantage of JavaScript\u0027s power to build robust web-scale or enterprise applications that are easy to extend and maintain. By applying the design patterns outlined in this practical book, experienced JavaScript developers will learn how to write flex",
+      "website": "http://chimera.labs.oreilly.com/books/1234000000262/index.html"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:25</td>
+        <td>
+#Test Name: AddBookToCollectionSuccessfully #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1770.36</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="3">AddBookToCollectionUnauthorized</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3MjV9.pD_Nhb03WGrQxCQj0eSQ2frbeP7bzEg_BUSs4uCQ0R8",
+  "expires": "2026-06-14T10:05:25.844Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Endpoint: /BookStore/v1/Books        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+Status Code: 401 - Unauthorized        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "code": "1200",
+  "message": "User not authorized!"
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:26</td>
+        <td>
+#Test Name: AddBookToCollectionUnauthorized #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>2312.91</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="4">DeleteBookFromCollectionSuccessfully</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3Mjd9.49ErOjA4EE2EEZam1ZYGnIcXie20JsPfWYu4pe3A6i4",
+  "expires": "2026-06-14T10:05:27.623Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Method: Delete        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Endpoint: /BookStore/v1/Book        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:28</td>
+        <td>
+Status Code: 204 - NoContent        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:29</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:29</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:29</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:29</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:29</td>
+        <td>
+#Test Name: DeleteBookFromCollectionSuccessfully #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1664.84</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="5">DeleteBookToCollectionUnauthorized</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3Mjl9.wVsuRZe2RQsiUhk70bVR5ChRpCnWrC49BNhojK-NhEw",
+  "expires": "2026-06-14T10:05:29.935Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Method: Delete        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Endpoint: /BookStore/v1/Book        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+Status Code: 401 - Unauthorized        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "code": "1200",
+  "message": "User not authorized!"
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:30</td>
+        <td>
+#Test Name: DeleteBookToCollectionUnauthorized #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>3917.03</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="6">ReplaceBookInCollectionSuccessfully</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3MzF9.t-C3-LurG8ccEfxUELn_mKb1zGYjznPwD0_TwF-QWKE",
+  "expires": "2026-06-14T10:05:31.599Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:32</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Method: Delete        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Endpoint: /BookStore/v1/Book        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Status Code: 204 - NoContent        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Endpoint: /BookStore/v1/Books        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+Status Code: 201 - Created        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:33</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "books": [
+    {
+      "isbn": "9781491950296"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Method: Put        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Endpoint: /BookStore/v1/Books/9781491950296        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:34</td>
+        <td>
+#Test Name: ReplaceBookInCollectionSuccessfully #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1847.02</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="7">ReplaceBookToCollectionUnauthorized</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3MzV9.r9IAtTKcTdLWIcnBX6Z2hjiH9EJJjnN00AoxyQWpjMM",
+  "expires": "2026-06-14T10:05:35.517Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Method: Put        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Endpoint: /BookStore/v1/Books/9781491950296        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+Status Code: 401 - Unauthorized        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "code": "1200",
+  "message": "User not authorized!"
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:36</td>
+        <td>
+#Test Name: ReplaceBookToCollectionUnauthorized #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">GetUserTests</p>
+            <p class="text-sm">
+              <span>5:05:45 PM</span> / <span>9387.18 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">GetUserTests</h5>
+                  <span class='badge badge-success'>7/6/2026 5:05:45 PM</span>
+                  <span class='badge badge-danger'>7/6/2026 5:05:54 PM</span>
+                  <span class='badge badge-default'>9387.18 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+  <div class="mt-4">
+  <div class="accordion">
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>5899.66</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="9">GetUserByIdSuccessfully</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3NTB9.1Cmj1DyZzVBNbSvlSDHzfkLZP4KTONoco4xiQsqEq2c",
+  "expires": "2026-06-14T10:05:50.370Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:51</td>
+        <td>
+#Test Name: GetUserByIdSuccessfully #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1894.26</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="10">GetUserByIdSuccessfullyWhenHasBooks</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:52</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:52</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:52</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:52</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3NTJ9.7EF9dvSh4CoVqWT_BuvU8kIH2CaAOYUAl-I2bEpMgoo",
+  "expires": "2026-06-14T10:05:52.132Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "userId": "5cc88b59-898c-4a5e-882d-6616a46ead5a",
+  "username": "nxuandao1234",
+  "books": [
+    {
+      "isbn": "9781593275846",
+      "title": "Eloquent JavaScript, Second Edition",
+      "subTitle": "A Modern Introduction to Programming",
+      "author": "Marijn Haverbeke",
+      "publish_date": "2014-12-14T00:00:00.000Z",
+      "publisher": "No Starch Press",
+      "pages": 472,
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ",
+      "website": "http://eloquentjavascript.net/"
+    },
+    {
+      "isbn": "9781491904244",
+      "title": "You Don\u0027t Know JS",
+      "subTitle": "ES6 \u0026 Beyond",
+      "author": "Kyle Simpson",
+      "publish_date": "2015-12-27T00:00:00.000Z",
+      "publisher": "O\u0027Reilly Media",
+      "pages": 278,
+      "description": "No matter how much experience you have with JavaScript, odds are you don\u2019t fully understand the language. As part of the \\\u0022You Don\u2019t Know JS\\\u0022 series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st",
+      "website": "https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20\u0026%20beyond"
+    }
+  ]
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:53</td>
+        <td>
+#Test Name: GetUserByIdSuccessfullyWhenHasBooks #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+            <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge pass-bg log ">Pass</span></li>
+              <li title="Time taken"><span class='badge badge-default'>1590.98</span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <div class="node" id="11">GetUserByIdUnauthorized</div>
+          </div>
+        </div>
+        <div class="collapse">
+          <div class="card-body">
+            <div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Method: Post        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Endpoint: /Account/v1/GenerateToken        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Status Code: 200 - OK        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im54dWFuZGFvMTIzNCIsInBhc3N3b3JkIjoiTnh1YW5kYW8xQDEyMzQiLCJpYXQiOjE3ODA4MjY3NTR9.UPMhJZPOyNANDMaqoNBNbNbUCpdjr64R90zeiamrXOA",
+  "expires": "2026-06-14T10:05:54.037Z",
+  "status": "Success",
+  "result": "User authorized successfully."
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Method: Get        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Endpoint: /Account/v1/User/5cc88b59-898c-4a5e-882d-6616a46ead5a        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+Status Code: 401 - Unauthorized        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+
+        <b>Response Body</b>
+        <pre>{
+  "code": "1200",
+  "message": "User not authorized!"
+}</pre>        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Jun 07, 2026 17:05:54</td>
+        <td>
+#Test Name: GetUserByIdUnauthorized #Status: Pass        </td>
+      </tr>
+  </tbody>
+</table>            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div> 
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-tools">
+      <ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+    </div>
+    <div class="test-content-detail"><div class="detail-body"></div></div>
+  </div>
+</div>
+
+     
+
+<div class="container-fluid p-4 view dashboard-view">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Started</p>
+          <h3>7/6/2026 5:05:18 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Ended</p>
+          <h3>7/6/2026 5:05:54 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-pass">Tests Passed</p>
+          <h3>2</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-fail">Tests Failed</p>
+          <h3>0</h3>
+      </div></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Tests</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='parent-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'>
+            <b>2</b> tests passed
+            </small>
+          </div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> tests failed, 
+            <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Steps</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='child-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'><b>9</b> steps passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> steps failed, 
+            <b>0</b> skipped, <b data-tooltip='%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Log events</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='events-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='0%'><b>9</b> events passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> events failed, 
+            <b data-tooltip='%'>98</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row"><div class="col-md-12">
+    <div class="card"><div class="card-header"><p>Timeline</p></div>
+      <div class="card-body pt-0"><div>
+        <canvas id="timeline" height="120"></canvas>
+      </div></div>
+    </div>
+  </div></div>
+  <script>
+	var timeline = { "BookStoreTests":18629.6363,"GetUserTests":9387.1771 };
+  </script>
+  <div class="row">
+      <div class="col-md-4 sysenv-container">
+      <div class="card">
+        <div class="card-header"><p>System/Environment</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Host Name</td>
+              <td>ADMIN</td>
+            </tr>
+            <tr>
+              <td>Environment</td>
+              <td>QA</td>
+            </tr>
+            <tr>
+              <td>Browser </td>
+              <td>API</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var statusGroup = {
+    parentCount: 2,
+    childCount: 9,
+    grandChildCount: 0,
+    eventsCount: 107,
+
+passParent:2,failParent:0,warningParent:0,skipParent:0,    
+passChild:9,failChild:0,warningChild:0,skipChild:0,infoChild:0,    
+passGrandChild:0,failGrandChild:0,warningGrandChild:0,skipGrandChild:0,infoGrandChild:0,    
+passEvents:9,failEvents:0,warningEvents:0,skipEvents:0,infoEvents:98,  };
+</script>
+
+    </div>
+   </div>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/spark/js/spark-script.js"></script>
+<script type='text/javascript'></script>
+</body>
+</html>
